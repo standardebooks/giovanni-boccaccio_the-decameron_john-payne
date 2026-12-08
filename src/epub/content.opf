@@ -43,6 +43,8 @@
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85051166</meta>
 		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-1">set</meta>
 		<meta property="schema:abstract">Seven women and three men each tell a story a day for ten days while sheltering to avoid the black plague.</meta>
 		<dc:description>
 			&lt;p&gt;In the time of a devastating pandemic, seven women and three men withdraw to a country estate outside Florence to give themselves a diversion from the death around them. Once there, they decide to spend some time each day telling stories, each of the ten to tell one story each day. They do this for ten days, with a few other days of rest in between, resulting in the 100 stories of the &lt;i&gt;Decameron&lt;/i&gt;.&lt;/p&gt;
